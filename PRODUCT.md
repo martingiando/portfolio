@@ -25,7 +25,7 @@ He is strongest in frontend (React, Next.js, TypeScript) and comfortable owning 
 
 - The site is Next.js 16 (App Router), React 19, Tailwind CSS 4, Framer Motion and Lenis, deployed on Vercel at martingiando.vercel.app. There is no custom domain.
 - The site and repo are public. Employment shown is exactly what `src/data/experience.ts` holds; never add employers, clients, roles or dates beyond it. The phone number never appears; the email can.
-- The public headline is "Senior Full Stack Engineer". He is open to full-time and freelance work. Spanish lives on a single `/es` page.
+- The public headline is "Senior Full Stack Engineer". He works full time at Ekumen (since Mar 2026) and is open to freelance work only. Spanish lives on a single `/es` page.
 - Never invent results, metrics or numbers.
 
 ## Evidence on Hand

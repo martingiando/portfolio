@@ -172,7 +172,7 @@ Two cold neutrals, one electric accent, two supporting blues and one live green,
 - **Deep Navy** (navy): the italic voice on the sky block, the Cloud & DevOps chips (with a sky ring), and the "rest of the story" tile.
 
 ### Tertiary
-- **Live Mint** (mint): marks anything live: the blinking caret and the pulsing status dot (hero "Open to work", the current role). Beyond that it appears only as the Frontend chip colour and the footer band.
+- **Live Mint** (mint): marks anything live: the blinking caret and the pulsing status dot (hero "Open to freelance", the current role). Beyond that it appears only as the Frontend chip colour and the footer band.
 
 ### Neutral
 - **Editor Ink** (ink): the main dark ground (hero, experience, contact, nav, footer) and text on light grounds.

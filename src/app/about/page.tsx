@@ -25,7 +25,7 @@ export default function AboutPage() {
   return (
     <PageShell
       title="About Martín Giando"
-      lead="Martín Giando is a Senior Full Stack Engineer based in Buenos Aires, Argentina, with 5+ years building web applications with React, Next.js, TypeScript and Node.js. Martín is open to full-time roles and freelance projects."
+      lead="Martín Giando is a Senior Full Stack Engineer based in Buenos Aires, Argentina, with 5+ years building web applications with React, Next.js, TypeScript and Node.js. Martín is open to freelance projects."
     >
       <JsonLd
         data={{
@@ -40,7 +40,7 @@ export default function AboutPage() {
           facts={[
             ["Role", SITE_CONFIG.role],
             ["Location", "Buenos Aires, Argentina (UTC−3), working remotely"],
-            ["Open to", "Full-time roles and freelance projects"],
+            ["Open to", "Freelance projects"],
             ["Languages", "Spanish (native) and English (C2, EF SET 71/100)"],
             [
               "Contact",
@@ -71,8 +71,11 @@ export default function AboutPage() {
             one as the team grew to 15 people, while guiding 3 teammates.
           </p>
           <p>
-            Since 2025 Martín has also worked as an independent full stack
-            developer, and is currently on a freelance project. Earlier roles
+            Since March 2026 Martín has been a Senior Full Stack Software
+            Engineer at Ekumen, a Buenos Aires engineering company that builds
+            software for robotics and extended reality, working with React and
+            TypeScript on the frontend and Node.js and Rust on the backend.
+            Earlier roles
             include Globant Argentina, Mudafy Argentina, freelance work with
             SkillTech Group, and mentoring frontend students at Hack Academy in
             evening classes.

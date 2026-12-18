@@ -9,7 +9,7 @@ export const SITE_CONFIG = {
   location: "Buenos Aires, AR",
   role: "Senior Full Stack Engineer",
   tagline:
-    "5+ years building web applications with React, Next.js, TypeScript and Node.js. Open to full-time roles and freelance projects, remote from Buenos Aires.",
+    "5+ years building web applications with React, Next.js, TypeScript and Node.js. Open to freelance projects, remote from Buenos Aires.",
   cv: "/martin-giando-cv.pdf",
 } as const;
 

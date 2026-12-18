@@ -65,7 +65,7 @@ export function Contact() {
             ]}
           />
           <p className="mt-8 max-w-[44ch] text-lg leading-relaxed text-(--ink-soft)">
-            Full-time or freelance, remote from Buenos Aires (UTC−3). Copy my email, or leave a message here. I
+            Freelance projects, remote from Buenos Aires (UTC−3). Copy my email, or leave a message here. I
             usually reply within 24 hours.
           </p>
           <div className="mt-8 max-w-3xl">

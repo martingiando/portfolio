@@ -9,7 +9,7 @@ import { PageSection, PageShell, textLink } from "@/components/shared/page-shell
 export const metadata: Metadata = {
   title: "Hire a Senior Full Stack Engineer",
   description:
-    "Hire Martín Giando, a Senior Full Stack Engineer in Argentina (UTC−3) for React, Next.js, TypeScript and Node.js. Open to full-time and freelance, remote.",
+    "Hire Martín Giando, a Senior Full Stack Engineer in Argentina (UTC−3) for React, Next.js, TypeScript and Node.js. Open to freelance projects, remote.",
   alternates: { canonical: "/hire" },
 };
 
@@ -19,7 +19,7 @@ export default function HirePage() {
   return (
     <PageShell
       title="Work with me"
-      lead="I'm Martín Giando, a Senior Full Stack Engineer working remotely from Buenos Aires, Argentina. I'm open to full-time roles and freelance projects."
+      lead="I'm Martín Giando, a Senior Full Stack Engineer working remotely from Buenos Aires, Argentina. I'm open to freelance projects."
     >
       <PageSection title="What I build">
         <p className={answer}>

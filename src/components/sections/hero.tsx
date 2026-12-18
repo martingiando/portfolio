@@ -39,7 +39,7 @@ export function Hero() {
           >
             <li className="flex items-center gap-2.5 font-semibold text-(--snow)">
               <span className="mg-live" aria-hidden="true" />
-              Open to work
+              Open to freelance
             </li>
             <li>
               <span className="text-(--snow)">
@@ -75,8 +75,7 @@ export function Hero() {
       <Band
         className="bg-(--blue) text-(--snow)"
         words={[
-          ["Open to full-time"],
-          ["freelance", "and"],
+          ["freelance", "open to"],
           ["React"],
           ["Next.js"],
           ["TypeScript"],

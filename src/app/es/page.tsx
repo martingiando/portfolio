@@ -14,7 +14,7 @@ import {
 export const metadata: Metadata = {
   title: "Desarrollador Full Stack Senior en Argentina",
   description:
-    "Martín Giando, desarrollador full stack senior en Buenos Aires. React, Next.js, TypeScript y Node.js. Abierto a trabajo fijo y proyectos freelance.",
+    "Martín Giando, desarrollador full stack senior en Buenos Aires. React, Next.js, TypeScript y Node.js. Abierto a proyectos freelance.",
   alternates: {
     canonical: "/es",
     languages: { en: "/about", es: "/es" },
@@ -47,7 +47,7 @@ export default function SpanishPage() {
     <PageShell
       lang="es"
       title="Desarrollador Full Stack Senior"
-      lead="Soy Martín Giando, desarrollador full stack senior con más de 5 años creando aplicaciones web con React, Next.js, TypeScript y Node.js. Trabajo en remoto desde Buenos Aires, Argentina, y estoy abierto a trabajo fijo y a proyectos freelance."
+      lead="Soy Martín Giando, desarrollador full stack senior con más de 5 años creando aplicaciones web con React, Next.js, TypeScript y Node.js. Trabajo en remoto desde Buenos Aires, Argentina, y estoy abierto a proyectos freelance."
     >
       <JsonLd
         data={{
@@ -62,7 +62,7 @@ export default function SpanishPage() {
         <FactList
           facts={[
             ["Ubicación", "Buenos Aires, Argentina (UTC−3), en remoto"],
-            ["Busco", "Trabajo fijo y proyectos freelance"],
+            ["Busco", "Proyectos freelance"],
             ["Idiomas", "Español (nativo) e inglés (C2, EF SET 71/100)"],
             [
               "Contacto",
@@ -93,8 +93,11 @@ export default function SpanishPage() {
             mientras el equipo crecía a 15 personas, y guié a 3 compañeros.
           </p>
           <p>
-            Desde 2025 también trabajo de forma independiente y hoy estoy en un
-            proyecto freelance.
+            Desde marzo de 2026 soy{" "}
+            <span lang="en">Senior Full Stack Software Engineer</span> en
+            Ekumen, una empresa de ingeniería de Buenos Aires que desarrolla
+            software para robótica y realidad extendida. Trabajo en el frontend
+            con React y TypeScript y en el backend con Node.js y Rust.
           </p>
         </div>
       </PageSection>

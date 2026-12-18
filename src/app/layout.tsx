@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: `%s — ${SITE_CONFIG.name}`,
   },
   description:
-    "Martín Giando, Senior Full Stack Engineer in Buenos Aires, Argentina. React, Next.js, TypeScript and Node.js. Open to full-time roles and freelance projects.",
+    "Martín Giando, Senior Full Stack Engineer in Buenos Aires, Argentina. React, Next.js, TypeScript and Node.js. Open to freelance projects.",
   // Titles, descriptions and images fall back to each page's own
   openGraph: {
     siteName: SITE_CONFIG.name,

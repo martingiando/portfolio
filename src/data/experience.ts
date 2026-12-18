@@ -3,12 +3,12 @@ import type { Experience } from "@/types";
 export const experiences: Experience[] = [
   {
     id: "01",
-    company: "Freelance",
-    title: "Independent Full Stack Developer",
-    period: "2025 — Present",
+    company: "Ekumen",
+    title: "Senior Full Stack Software Engineer",
+    period: "Mar 2026 — Present",
     description:
-      "Currently working on a freelance project. Also built Kiwo, a rental management dashboard, full stack.",
-    technologies: ["Next.js", "NestJS", "PostgreSQL", "Redis"],
+      "Ekumen is a global engineering company based in Buenos Aires that builds software for robotics and extended reality, with clients across the Americas and Europe. Working across frontend and backend: React and TypeScript interfaces with Tailwind CSS and React Hook Form, and backend work in Node.js and, for the first time professionally, Rust.",
+    technologies: ["React", "TypeScript", "Tailwind CSS", "React Hook Form", "Node.js", "Rust"],
     current: true,
   },
   {
